@@ -10,3 +10,5 @@ Very ofter iOS users use the mobile network, so I added loading only for visible
 
 ## UI
 I didn't spend much time on this part and used standard UISplitViewController. Also, the user' list has an index for faster navigation between users. And yes, usernames are ordered by name. I do reorder for all users after the app fetched new users. Differ sometimes provides animation lag, I checked Dwifft and it has +- the same result. I didn't 
+
+PS. The project has swiftlint. I didn't add HockeySdk and fastline because they don't any sense in this project.
